@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+    html {
+        min-height: 100%;
+        background: repeating-radial-gradient(#000 0 0.00012%, #3a3a3a 0 0.00025%) 60% 60%/2400px 2400px, repeating-conic-gradient(#000 0 0.00012%, #3a3a3a 0 0.00025%) 40% 40%/2400px 2400px, #121212;
+        background-blend-mode: difference;
+    }
+    body {
+        @apply min-h-screen;
+    }
+}

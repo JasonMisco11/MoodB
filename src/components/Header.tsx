@@ -26,7 +26,7 @@ const Header = () => {
         <a className="text-base tracking-wider transition-colors hover:text-gray-500 z-50" href="#">Contact</a>
       </nav>
 
-      <button className="hidden md:block bg-[#a7a7a7] text-black py-3 px-6 rounded-md border-none transition-all duration-500 hover:bg-white cursor-pointer z-50">Sign Up</button>
+      <button className="hidden md:block bg-[#fff] text-black  py-2 px-4 rounded-md border-none transition-all duration-500 hover:bg-white cursor-pointer z-50">Sign Up</button>
     
     {/* Responsive, with hamburger menu icon from boxicon*/}
     <button onClick={toggleMobileMenu} className="md:hidden text-3xl p-2 z-50 text-white">

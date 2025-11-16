@@ -4,20 +4,22 @@ const Hero = () => {
   return (
     <main className="flex lg:mt-20 flex-col lg:flex-row items-center justify-between min-h[calc(90vh-6rem)]">
       <div className="max-w-xl ml-[5%] z-10 mt-[90%] md:mt-[60%] lg:mt-[0]">
-        <div className='relative w-[95%] sm:w-48 h-10 bg-gradient-to-r from[#656565] to [e99b]'> 
-            <div className="bg-[#fff] text-black  py-2 px-4 rounded-md border-none transition-all duration-500 hover:bg-white cursor-pointer">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-wider my-4 text-white">
+                Turn Moments into<br /> <span className='bg-gradient-to-r from-pink-300 to-pink-400 bg-clip-text text-transparent'>Memories.</span> 
+              </h2>
+              <p className="text-base sm:text-lg text-gray-400 max-w-[25rem] lg:max-w-[30rem] my-8">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+              </p>
+        <div className='relative w-[95%] sm:w-48 h-10'> 
+          
+            <div className="bg-[#fff] text-black text-xl py-2 px-4 rounded-md border-none transition-all duration-500 hover:shadow-[0_0_15px_rgba(255,255,255,1.5)] cursor-pointer">
                 <i class='bx bx-gift'></i>  SEND A GIFT   
             </div>
-            <div>
-              <h2 className="text-3xl text-white bg-gradient-to-t">
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
-              </h2>
-              <p className="flex flex-row justify-center items-center text-white">  
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatum fugit labore quasi. Eius nobis quo mollitia ad asperiores debitis ratione! Ex, quos nisi? Et ducimus numquam harum accusamus ullam perspiciatis?
-              </p>
-            </div>
+            
+              
+            
 
-        </div>
+        </div>  
       </div>
     </main>
   )

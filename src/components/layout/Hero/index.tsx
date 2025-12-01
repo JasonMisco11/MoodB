@@ -15,11 +15,12 @@ const Hero = () => {
             <button className="bg-[#fff] text-black text-xl py-2 px-4 rounded-md border-none transition-all duration-500 hover:shadow-[0_0_15px_rgba(255,255,255,1.5)] cursor-pointer">
                 <i className='bx bx-gift'></i>  SEND A GIFT   
             </button>
-            
-              
-            
-
+                      
+          
         </div>  
+      </div>
+      <div className="flex lg:mr-50">
+        
       </div>
     </main>
   )

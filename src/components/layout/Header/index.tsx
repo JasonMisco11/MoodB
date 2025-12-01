@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+// import { NavLink } from 'react-router-dom';
 import 'boxicons/css/boxicons.min.css';
 type NavItem = {
   label: string;
   href: string;
 };
+
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'Home', href: '/' },
@@ -33,7 +34,7 @@ export const Header = () => {
           <NavLink 
             key={item.label}
             to={item.href}
-            className={({ isActive }) => 
+            className={({ isActive:boolean }) => 
               `text-base tracking-wider transition-colors z-50 ${
                 isActive ? 'text-indigo-400 font-bold' : 'hover:text-gray-300'
               }`
